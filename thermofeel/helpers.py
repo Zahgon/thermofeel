@@ -12,29 +12,24 @@
 
 # convert Celsius to Kelvin
 def celsius_to_kelvin(tc):
-    tk = tc + 273.15
-    return tk
+    pass
 
 
 # convert Kelvin to Celsius
 def kelvin_to_celsius(tk):
-    tc = tk - 273.15
-    return tc
+    pass
 
 
 # convert Kelvin to Fahrenheit
 def kelvin_to_fahrenheit(tk):
-    tf = (tk - 273.15) * 9 / 5 + 32
-    return tf
+    pass
 
 
 # convert Fahrenheit to Celsius
 def fahrenheit_to_celsius(tf):
-    tc = (tf - 32) * 5 / 9
-    return tc
+    pass
 
 
 # convert Fahrenheit to Kelvin
 def fahrenheit_to_kelvin(tf):
-    tk = (tf + 459.67) * 5 / 9
-    return tk
+    pass
